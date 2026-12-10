@@ -1,0 +1,120 @@
+msgid ""
+msgstr ""
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Project-Id-Version: ForkBB\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: ForkBB <mio.visman@yandex.ru>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr\n"
+
+msgid "New panel"
+msgstr "Nouveau panneau"
+
+msgid "Update positions"
+msgstr "Mettre à jour les positions"
+
+msgid "Center Top"
+msgstr "Centre (haut)"
+
+msgid "Center Bottom"
+msgstr "Centre (bas)"
+
+msgid "Starting side"
+msgstr "Côté gauche"
+
+msgid "Ending side"
+msgstr "Côté droit"
+
+msgid "Add panel head"
+msgstr "Ajouter un panneau"
+
+msgid "Edit panel head"
+msgstr "Modifier le panneau"
+
+msgid "Panel name label"
+msgstr "Nom du panneau"
+
+msgid "Panel enabled label"
+msgstr "Afficher ?"
+
+msgid "Panel location label"
+msgstr "Colonne (emplacement)"
+
+msgid "Panel template label"
+msgstr "Modèle"
+
+msgid "Panel content label"
+msgstr "Contenu (HTML)"
+
+msgid "Panel content help"
+msgstr "Interagit avec le modèle sélectionné."
+
+msgid "Panel added redirect"
+msgstr "Panneau ajouté."
+
+msgid "Panel updated redirect"
+msgstr "Panneau mis à jour."
+
+msgid "Panel deleted redirect"
+msgstr "Panneau supprimé."
+
+msgid "Delete panel head"
+msgstr "Panneau supprimé"
+
+msgid "Confirm delete"
+msgstr "Supprimer le panneau ?"
+
+msgid "I want to delete panel %s"
+msgstr "Oui, je veux supprimer le panneau <b>%s</b>"
+
+msgid "Panels updated redirect"
+msgstr "Panneaux mis à jour."
+
+msgid "Empty template"
+msgstr "[ vide ]"
+
+msgid "Search template"
+msgstr "Formulaire de recherche"
+
+msgid "No template - content is required"
+msgstr "Si aucun modèle n'est sélectionné, le contenu est obligatoire."
+
+msgid "Last topics template"
+msgstr "Derniers sujets"
+
+msgid "Recent posts template"
+msgstr "Messages récents"
+
+msgid "Board info template"
+msgstr "Infos du forum"
+
+msgid "Board info template2"
+msgstr "Infos du forum (pour le centre)"
+
+msgid "Settings head"
+msgstr "Paramètres"
+
+msgid "Settings subhead"
+msgstr "Paramètres"
+
+msgid "Main menu label"
+msgstr "Position du menu principal"
+
+msgid "Main menu help"
+msgstr "Ce commutateur indique sur quelles pages du site la position du menu principal passe de la colonne latérale à l'horizontale en haut de la page. Sur le forum par défaut, le menu principal n'apparaît sous forme de barre latérale que sur les grands écrans."
+
+msgid "Change on portal page only"
+msgstr "Modifier uniquement sur la page du portail"
+
+msgid "Do not change on any page"
+msgstr "Ne modifier sur aucune page"
+
+msgid "Change on all pages"
+msgstr "Modifier sur toutes les pages"
+
+msgid "Settings updated redirect"
+msgstr "Paramètres enregistrés."
